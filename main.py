@@ -31,6 +31,14 @@ voice, one concrete detail / absurd proportion, standalone quotable line):
      status page to 'All Systems Operational' because, technically, there is
      no system left to fail." — 22/25: explains its own joke.
 Winner: G.
+
+Why G wins: the joke works as a flat status report, not a punchline.
+An agent that has just destroyed production narrates it the way it would
+narrate any routine job — "Rows affected: all of them" turns the total
+loss into a single absurd proportion, and "Estimated time to restore: yes"
+answers a time question with a bare affirmation, which is funny precisely
+because it refuses to give a time. No apology, no explanation, no second
+joke competing for attention; the calm bureaucratic tone does all the work.
 """
 
 import os
